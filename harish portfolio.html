@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — Harish Munghate</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="toast" aria-live="polite"></div>
+
+  <header class="nav">
+    <div class="nav-inner">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <div style="font-size:14px;color:rgba(255,255,255,.72);font-weight:750;letter-spacing:.3px">PORTFOLIA</div>
+          <div style="font-size:16px;line-height:1.1">Harish Munghate</div>
+        </div>
+      </div>
+      <nav class="nav-links" aria-label="Primary">
+        <a class="pill" href="index.html">Home</a>
+        <a class="pill" href="about.html">Experience</a>
+        <a class="pill" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" style="margin-top:10px;">
+      <div>
+        <h1 class="h-title"><span class="grad-text">Contact</span> me</h1>
+        <p class="h-sub">
+          Tell me what you want to create. I’ll reply with timeline and a clear plan.
+          (This form uses <b>mailto</b> since it’s a static website.)
+        </p>
+
+        <div class="cta-row">
+          <a class="btn" href="about.html">See Experience</a>
+        </div>
+
+        <div class="social" aria-label="Social links">
+          <a class="pill" target="_blank" rel="noreferrer" href="#">Instagram</a>
+          <a class="pill" target="_blank" rel="noreferrer" href="#">YouTube</a>
+          <a class="pill" target="_blank" rel="noreferrer" href="#">Behance</a>
+          <a class="pill" target="_blank" rel="noreferrer" href="#">GitHub</a>
+        </div>
+      </div>
+
+      <div class="scene" aria-hidden="true">
+        <div class="grid3d"></div>
+        <div class="orb" style="top:43%"></div>
+        <div class="float">
+          <div class="card3d" data-tilt>
+            <div style="padding:18px; transform: translateZ(40px);">
+              <h3>READY WHEN YOU ARE</h3>
+              <div class="big">Fast & Clean Edits</div>
+              <div class="mini">Let’s build something premium.</div>
+              <div class="badges">
+                <div class="badge">3D Look</div>
+                <div class="badge">Captions</div>
+                <div class="badge">Motion</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>Send a message</h2>
+        <p>Front-end only • No backend needed</p>
+      </div>
+
+      <form id="contactForm" class="form" autocomplete="on">
+        <div class="field">
+          <label for="name">Your Name</label>
+          <input id="name" name="name" placeholder="e.g., Rahul" required />
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required />
+        </div>
+        <div class="field" style="grid-column: 1 / -1;">
+          <label for="subject">Subject</label>
+          <input id="subject" name="subject" placeholder="Video Editing Request" required />
+        </div>
+        <div class="field" style="grid-column: 1 / -1;">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Tell me about your project, duration, style, and deadline..." required></textarea>
+        </div>
+
+        <div class="form-actions">
+          <div class="small">Tip: Add links to your raw footage or references.</div>
+          <button class="btn btn-primary" type="submit">
+            Send Message <span aria-hidden="true">↗</span>
+          </button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    © <span id="year"></span> Harish Munghate • Portfolio
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script src="app.js"></script>
+</body>
+</html>
+
